@@ -14,6 +14,6 @@ By default each session token will expire after 8 hours.  This default can be ca
 
 `session.SessionTimeout = TimeSpan.FromHours(5);`
 
-The exact time that your session token will expire can be checked using the SessionExpiryTime propery.
+The exact time that your session token will expire can be checked using the SessionExpiryTime property.
 
 `var sessionExpiryTime = session.SessionExpiryTime;`
