@@ -1,4 +1,3 @@
-# Session
 To interact with Betfair you will need to retrieve and pass a valid session token on every request.  Use the Session class to manage your active session and token. 
 
 ## Create a new session
