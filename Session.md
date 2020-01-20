@@ -1,4 +1,4 @@
-To interact with Betfair you need to retrieve and pass a valid session token on every request.  Use the Session class to manage your active session and token. 
+To interact with Betfair you need to retrieve and pass a valid session token on every request.  Use the Session class to manage your session and token. 
 
 ## Create a new session
 Before you get started you will need a valid Betfair AppKey and account.
@@ -17,3 +17,5 @@ By default each session token will expire after 8 hours.  This default can be ca
 The exact time that your session token will expire can be checked using the SessionExpiryTime property.
 
 `var sessionExpiryTime = session.SessionExpiryTime;`
+
+GetSessionTokenAsync will automatically handle calls to the appropriate Betfair endpoints of Login and KeepAlive.  GetSessionTokenAsync will call Login if the current session is invalid or expired and call KeepAlive if the session is about to expire.  By default KeepAlive will be called if the current session is due to expire within the next hour.   
